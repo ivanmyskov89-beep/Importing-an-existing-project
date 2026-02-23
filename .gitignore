@@ -1,0 +1,20 @@
+# Игнорировать папку tmp
+tmp/
+
+# Игнорировать файлы с суффиксами _old и _backup
+*_old
+*_backup
+
+# Игнорировать системные файлы Windows
+Thumbs.db
+desktop.ini
+
+# Игнорировать системные файлы Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Игнорировать временные файлы
+*.log
+*.tmp
+*.temp
